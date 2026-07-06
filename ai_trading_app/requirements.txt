@@ -1,0 +1,21 @@
+# AI Trading Application Dependencies
+# Windows Desktop Application for MetaTrader 5 AI Trading
+
+# Core Application
+PyQt6>=6.6.0
+
+# HTTP Requests for News/Analysis
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Optional: For TensorFlow integration (if using existing AI model)
+# tensorflow>=2.15.0
+# scikit-learn>=1.4.0
+# pandas>=2.0.0
+# numpy>=1.24.0
+
+# Build Tools
+pyinstaller>=6.0.0
+
+# Logging
+colorama>=0.4.6
